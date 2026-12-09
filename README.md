@@ -26,7 +26,7 @@
 
 I'm a software engineer with **12 years of experience**, taking systems from requirements to production. I work across backend, architecture, process automation and applied generative AI.
 
-I've shipped **100+ solutions to production**, including turning a process that took **one week into 40 minutes**.
+I've shipped **100+ solutions to production**.
 
 Today I build AI solutions for the **legal sector**: document pipelines with OCR and LLMs, RAG over legal content and local models. In that world, sensitive data, LGPD compliance and **LLM security (prompt injection)** are part of the design, not an afterthought.
 
@@ -71,13 +71,11 @@ Off the keyboard, you'll find me into **sports**, **games** and **anime**, or **
 
 Sou engenheiro de software com **12 anos de experiência**, levando sistemas do requisito à produção. Atuo com backend, arquitetura, automação de processos e IA generativa aplicada.
 
-Já coloquei **mais de 100 soluções em produção**, incluindo um processo que levava **uma semana e passou a levar 40 minutos**.
+Já coloquei **mais de 100 soluções em produção**.
 
 Hoje desenvolvo soluções de IA para o **setor jurídico**: pipelines de documentos com OCR e LLMs, RAG sobre conteúdo jurídico e modelos locais. Nesse contexto, dados sensíveis, LGPD e **segurança de LLMs (prompt injection)** fazem parte do projeto desde o início.
 
 Sempre gostei de tecnologia, e foi isso que me levou à programação. **Hardware** me atrai tanto quanto software. Fora do teclado, curto **esportes**, **games**, **animes**, **viajar** e o **campo**.
-
-Aberto a **vagas remotas** (Brasil e exterior) e **projetos freelance**.
 
 </details>
 
