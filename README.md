@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/JhonathanDomingues">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=900&color=58A6FF&center=true&vCenter=true&width=620&lines=12+years+building+software+that+runs+in+production;Backend+%E2%80%A2+Architecture+%E2%80%A2+Integrations;RAG+%E2%80%A2+OCR+%E2%80%A2+Local+LLMs+%E2%80%A2+AI+Security;From+one+week+to+40+minutes." alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=900&color=58A6FF&center=true&vCenter=true&width=620&lines=12+years+building+software+that+runs+in+production;Backend+%E2%80%A2+Architecture+%E2%80%A2+Integrations;RAG+%E2%80%A2+OCR+%E2%80%A2+Local+LLMs+%E2%80%A2+AI+Security;IA." alt="Typing SVG" />
   </a>
 </p>
 
