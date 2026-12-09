@@ -10,7 +10,6 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Open%20to-Remote%20roles%20%26%20Freelance-1f6feb?style=for-the-badge" alt="Open to remote roles and freelance" />
   <img src="https://img.shields.io/badge/Based%20in-S%C3%A3o%20Paulo%2C%20BR-0e4d64?style=for-the-badge" alt="Based in São Paulo, Brazil" />
 </p>
 
