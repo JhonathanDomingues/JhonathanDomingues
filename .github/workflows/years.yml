@@ -29,7 +29,8 @@ jobs:
           echo "Years of experience: $years"
 
           # Text markers: <!--years-->N<!--/years-->
-          sed -i -E "s|<!--years-->[0-9]+<!--/years-->|<!--years-->${years}<!--/years-->|g" README.md
+          # README e imagem de topo (assets/hero.svg) usam os mesmos marcadores
+          sed -i -E "s|<!--years-->[0-9]+<!--/years-->|<!--years-->${years}<!--/years-->|g" README.md assets/hero.svg
           # Typing SVG: any line starting with N+years+
           sed -i -E "s/([=;])[0-9]+\+years\+/\1${years}+years+/g" README.md
           # Shields badge: experience-N%2B

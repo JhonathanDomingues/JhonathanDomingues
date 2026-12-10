@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="t d">
+  <title id="t">Jhonathan Domingues — Software Engineer</title>
+  <desc id="d">Backend, software architecture, automation and AI. São Paulo, Brazil.</desc>
+  <style>
+    .sans { font-family: Geist, Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }
+    .tile { fill: #131316; stroke: #222226; stroke-width: 1; }
+    .label { fill: #a1a1aa; font-size: 14px; }
+    .muted { fill: #a1a1aa; }
+    .chip { fill: none; stroke: #2e2e33; }
+    .cursor { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    .pulse { animation: pulse 2s ease-in-out infinite; transform-origin: 54px 54px; }
+    @keyframes pulse { 0%, 100% { opacity: .25; } 50% { opacity: .55; } }
+  </style>
+
+  <!-- fundo -->
+  <rect width="1200" height="440" rx="26" fill="#09090b"/>
+
+  <!-- hero -->
+  <rect class="tile" x="12" y="12" width="580" height="416" rx="22"/>
+  <circle class="pulse" cx="54" cy="54" r="9" fill="#3b82f6"/>
+  <circle cx="54" cy="54" r="4.5" fill="#3b82f6"/>
+  <text class="sans label" x="68" y="59">Software Engineer · São Paulo, BR</text>
+  <text class="sans" x="44" y="220" font-size="66" font-weight="700" fill="#fafafa" letter-spacing="-2.5">Jhonathan</text>
+  <text class="sans" x="44" y="290" font-size="66" font-weight="700" fill="#fafafa" letter-spacing="-2.5">Domingues<tspan fill="#3b82f6">.</tspan></text>
+  <text class="sans muted" x="44" y="350" font-size="19">Backend, software architecture, automation and AI.</text>
+  <text class="sans muted" x="44" y="380" font-size="19">Turning manual processes into systems that run on their own.</text>
+
+  <!-- terminal -->
+  <rect x="608" y="12" width="580" height="200" rx="22" fill="#0d0d10" stroke="#222226"/>
+  <g class="mono" font-size="15">
+    <text x="636" y="52" fill="#71717a">~/painel-dos-robos</text>
+    <text x="636" y="84" fill="#fafafa"><tspan fill="#3b82f6">$</tspan> robo run --queue invoices</text>
+    <text x="636" y="114" fill="#a1a1aa">✓ queue processed · retry with backoff</text>
+    <text x="636" y="144" fill="#a1a1aa">✓ signed webhook sent</text>
+    <text x="636" y="176" fill="#fafafa"><tspan fill="#3b82f6">$</tspan></text>
+  </g>
+  <rect class="cursor" x="652" y="162" width="9" height="18" fill="#fafafa"/>
+
+  <!-- destaque azul -->
+  <rect x="608" y="228" width="282" height="200" rx="22" fill="#3b82f6"/>
+  <text class="sans" x="634" y="264" font-size="14" fill="#ffffff" fill-opacity=".85">experience</text>
+  <text class="sans" x="634" y="350" font-size="56" font-weight="700" fill="#ffffff" letter-spacing="-2"><!--years-->12<!--/years--><tspan font-size="28" letter-spacing="-.5" dx="8">years</tspan></text>
+  <text class="sans" x="634" y="388" font-size="14" fill="#ffffff" fill-opacity=".9">as a developer, since 2014</text>
+  <text class="sans" x="634" y="408" font-size="14" fill="#ffffff" fill-opacity=".9">100+ solutions in production</text>
+
+  <!-- stack -->
+  <rect class="tile" x="906" y="228" width="282" height="200" rx="22"/>
+  <text class="sans label" x="932" y="264">stack</text>
+  <g class="mono" font-size="13" fill="#fafafa">
+    <rect class="chip" x="932" y="306" width="70" height="28" rx="14"/><text x="947" y="325">python</text>
+    <rect class="chip" x="1010" y="306" width="40" height="28" rx="14"/><text x="1022" y="325">go</text>
+    <rect class="chip" x="1058" y="306" width="40" height="28" rx="14"/><text x="1070" y="325">c#</text>
+    <rect class="chip" x="1106" y="306" width="62" height="28" rx="14"/><text x="1118" y="325">node</text>
+    <rect class="chip" x="932" y="342" width="62" height="28" rx="14"/><text x="945" y="361">react</text>
+    <rect class="chip" x="1002" y="342" width="86" height="28" rx="14"/><text x="1015" y="361">postgres</text>
+    <rect class="chip" x="1096" y="342" width="72" height="28" rx="14"/><text x="1109" y="361">docker</text>
+    <rect class="chip" x="932" y="378" width="54" height="28" rx="14"/><text x="945" y="397">llms</text>
+    <rect class="chip" x="994" y="378" width="54" height="28" rx="14"/><text x="1007" y="397">rag</text>
+    <rect class="chip" x="1056" y="378" width="54" height="28" rx="14"/><text x="1069" y="397">rpa</text>
+  </g>
+</svg>

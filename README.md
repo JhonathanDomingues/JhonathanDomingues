@@ -1,66 +1,99 @@
-<!-- Banner -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0e4d64,100:1f6feb&height=200&section=header&text=Jhonathan%20Domingues&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineer%20%E2%80%A2%20Backend%20%E2%80%A2%20Automation%20%E2%80%A2%20Applied%20AI&descSize=16&descAlignY=58" alt="Jhonathan Domingues" />
-</p>
+<a href="https://jhonathandomingues.github.io">
+  <img src="./assets/hero.svg" width="100%" alt="Jhonathan Domingues — Software Engineer · Backend, software architecture, automation and AI · São Paulo, BR" />
+</a>
 
 <p align="center">
-  <a href="https://github.com/JhonathanDomingues">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=900&color=58A6FF&center=true&vCenter=true&width=620&lines=12+years+building+software+that+runs+in+production;Backend+%E2%80%A2+Architecture+%E2%80%A2+Integrations;RAG+%E2%80%A2+OCR+%E2%80%A2+Local+LLMs+%E2%80%A2+AI+Security;IA." alt="Typing SVG" />
-  </a>
+  <a href="https://jhonathandomingues.github.io"><img src="https://img.shields.io/badge/Portfolio-3b82f6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/jhonathan-teixeira-3a2918a2/"><img src="https://img.shields.io/badge/LinkedIn-131316?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:domingues.jhonathan@gmail.com"><img src="https://img.shields.io/badge/Email-131316?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Based%20in-S%C3%A3o%20Paulo%2C%20BR-0e4d64?style=for-the-badge" alt="Based in São Paulo, Brazil" />
+## `$ cat about.md`
+
+I'm a software engineer with **<!--years-->12<!--/years--> years of experience**, taking systems from requirements to production on my own: business analysis, architecture, data modeling, infrastructure, security, implementation, testing, deployment and support.
+
+Since 2018 I've been building for the **legal sector**: REST APIs, integrations, RPA orchestration and **generative AI** that reads contracts and documents, extracts information and automates whole workflows, with **prompt-injection defense** designed in from day one.
+
+| <h3>since 2014</h3>building software | <h3>100+</h3>solutions shipped to production | <h3>1 week → ~40 min</h3>manual operations, automated |
+|:---|:---|:---|
+
+## `$ ls ~/projects`
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/JhonathanDomingues/painel-dos-robos"><img src="https://raw.githubusercontent.com/JhonathanDomingues/painel-dos-robos/main/docs/screenshots/robos.png" alt="painel-dos-robos" /></a>
+      <br/><sub><code>typescript · rpa</code></sub>
+      <h3><a href="https://github.com/JhonathanDomingues/painel-dos-robos">painel-dos-robos</a></h3>
+      RPA orchestration: queue with retry and backoff, cron scheduling, live logs over SSE and signed webhooks.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/JhonathanDomingues/leitor-de-contratos"><img src="https://raw.githubusercontent.com/JhonathanDomingues/leitor-de-contratos/main/docs/extracao.png" alt="leitor-de-contratos" /></a>
+      <br/><sub><code>python · ai</code></sub>
+      <h3><a href="https://github.com/JhonathanDomingues/leitor-de-contratos">leitor-de-contratos</a></h3>
+      Turns contract text into validated, structured data: parties, values, dates, terms and penalties.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/JhonathanDomingues/gerador-certificados-dotnet"><img src="https://raw.githubusercontent.com/JhonathanDomingues/gerador-certificados-dotnet/main/docs/certificado-moderno.png" alt="gerador-certificados-dotnet" /></a>
+      <br/><sub><code>c# · asp.net</code></sub>
+      <h3><a href="https://github.com/JhonathanDomingues/gerador-certificados-dotnet">gerador-certificados-dotnet</a></h3>
+      Batch PDF certificates and badges from a spreadsheet, each with an HMAC code and a QR validation page.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/JhonathanDomingues/leitor-notas-fiscais"><img src="https://raw.githubusercontent.com/JhonathanDomingues/leitor-notas-fiscais/main/docs/exemplo.png" alt="leitor-notas-fiscais" /></a>
+      <br/><sub><code>python · ocr</code></sub>
+      <h3><a href="https://github.com/JhonathanDomingues/leitor-notas-fiscais">leitor-notas-fiscais</a></h3>
+      Async OCR for receipts and NFC-e (photo or PDF), consolidating expenses by category and issuer.
+    </td>
+  </tr>
+</table>
+
+**More:**
+[`hub-integracoes`](https://github.com/JhonathanDomingues/hub-integracoes) one OpenAPI contract, Python and Go implementations ·
+[`guardrail-gateway`](https://github.com/JhonathanDomingues/guardrail-gateway) LLM proxy that blocks prompt injection ·
+[`rag-juridico-local`](https://github.com/JhonathanDomingues/rag-juridico-local) local RAG over legal documents ·
+[`exemplo-RPA-Selenium-API-DB`](https://github.com/JhonathanDomingues/exemplo-RPA-Selenium-API-DB) scraping robot → API → database
+
+## `$ stack --all`
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,fastapi,flask,go,cs,dotnet,nodejs,react&theme=dark" alt="Languages and frameworks" /><br/>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,docker,linux,aws,gcp,git,github,gitlab&theme=dark" alt="Data, infrastructure and tools" />
 </p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/jhonathan-teixeira-3a2918a2/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:domingues.jhonathan@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://x.com/jhowndomingues"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-</p>
-
----
-
-## About me
-
-I'm a software engineer with **<!--years-->12<!--/years--> years of experience**, taking systems from requirements to production. I work across backend, architecture, process automation and applied generative AI.
-
-I've shipped **100+ solutions to production**.
-
-Today I build AI solutions for the **legal sector**: document pipelines with OCR and LLMs, RAG over legal content and local models. In that world, sensitive data, LGPD compliance and **LLM security (prompt injection)** are part of the design, not an afterthought.
-
-## What I do
 
 ```txt
-AI engineering      →  RAG, OCR + LLM extraction, local models, prompt-injection defense
-Backend             →  REST APIs, OpenAPI contracts, async processing, integrations
-Automation          →  RPA orchestration, queues, retries, scheduling, live monitoring
-Delivery            →  Docker, CI/CD, cloud, production support
+AI & documents   →  OpenAI, Claude, Gemini, local LLMs, RAG, OCR, prompt-injection defense
+Automation       →  RPA, Selenium, n8n, in-house libraries
+Backend          →  REST APIs, OpenAPI contracts, async processing, integrations
+Delivery         →  Docker, CI/CD pipelines, VPS, AWS, GCP, production support
 ```
 
-## Tech stack
+## `$ git log --career`
+
+```txt
+dec/2018 — now       Systems Analyst · Fragata e Antunes Advogados Associados
+sep/2014 — jul/2018  Software Development Analyst · LIQ
+
+education            Systems Analysis and Development (CST) · UNINOVE · 2015–2018
+certifications       AI & Computational Intelligence · FIAP · 2026
+                     Software Engineering · FIAP · 2025
+                     DevOps · FIAP · 2022
+```
+
+## `$ contributions`
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,go,cs,dotnet,ts&theme=dark" alt="Languages and frameworks" /><br/>
-  <img src="https://skillicons.dev/icons?i=docker,linux,git,github&theme=dark" alt="Tools" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JhonathanDomingues/JhonathanDomingues/output/github-contribution-grid-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/JhonathanDomingues/JhonathanDomingues/output/github-contribution-grid-snake.svg" alt="Contribution snake" />
+  </picture>
 </p>
 
-## GitHub activity
+## `$ echo $HOBBIES`
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=JhonathanDomingues&show_icons=true&hide_border=true&theme=github_dark&title_color=58a6ff&icon_color=58a6ff&rank_icon=github" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JhonathanDomingues&layout=compact&hide_border=true&theme=github_dark&title_color=58a6ff" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/JhonathanDomingues/JhonathanDomingues/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" />
-</p>
-
-## Beyond the code
-
-I've always loved technology, and that's what led me to programming. **Hardware** gets the same passion as software: I like knowing how things work all the way down.
-
-Off the keyboard, you'll find me into **sports**, **games** and **anime**, or **traveling** and getting away to the **countryside**.
+I've always loved technology, and that's what led me to programming. **Hardware** gets the same passion as software: I like knowing how things work all the way down. Off the keyboard, you'll find me into **sports**, **games** and **anime**, or **traveling** and getting away to the **countryside**.
 
 ---
 
@@ -68,14 +101,14 @@ Off the keyboard, you'll find me into **sports**, **games** and **anime**, or **
 <summary><b>🇧🇷 Versão em português</b></summary>
 <br/>
 
-Sou engenheiro de software com **<!--years-->12<!--/years--> anos de experiência**, levando sistemas do requisito à produção. Atuo com backend, arquitetura, automação de processos e IA generativa aplicada.
+Sou engenheiro de software com **<!--years-->12<!--/years--> anos de experiência** e atuo de forma autônoma em todo o ciclo de um sistema: análise de negócio, arquitetura, modelagem de dados, infraestrutura, segurança, implementação, testes, implantação e sustentação.
 
-Já coloquei **mais de 100 soluções em produção**.
+Desde 2018 desenvolvo para o **setor jurídico**: APIs REST, integrações, orquestração de robôs RPA e **IA generativa** que interpreta contratos e documentos, extrai informações e automatiza fluxos inteiros, com **defesa contra prompt injection** desde o início do projeto.
 
-Hoje desenvolvo soluções de IA para o **setor jurídico**: pipelines de documentos com OCR e LLMs, RAG sobre conteúdo jurídico e modelos locais. Nesse contexto, dados sensíveis, LGPD e **segurança de LLMs (prompt injection)** fazem parte do projeto desde o início.
+Já são **mais de 100 soluções em produção**. Um exemplo: atividades operacionais que levavam **uma semana** passaram a rodar em **cerca de 40 minutos**.
 
 Sempre gostei de tecnologia, e foi isso que me levou à programação. **Hardware** me atrai tanto quanto software. Fora do teclado, curto **esportes**, **games**, **animes**, **viajar** e o **campo**.
 
-</details>
+🌐 Portfólio: **[jhonathandomingues.github.io](https://jhonathandomingues.github.io)**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,50:0e4d64,100:0d1117&height=100&section=footer" width="100%" alt="" />
+</details>
