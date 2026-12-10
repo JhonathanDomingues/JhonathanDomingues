@@ -23,7 +23,7 @@
 
 ## About me
 
-I'm a software engineer with **12 years of experience**, taking systems from requirements to production. I work across backend, architecture, process automation and applied generative AI.
+I'm a software engineer with **<!--years-->12<!--/years--> years of experience**, taking systems from requirements to production. I work across backend, architecture, process automation and applied generative AI.
 
 I've shipped **100+ solutions to production**.
 
@@ -68,7 +68,7 @@ Off the keyboard, you'll find me into **sports**, **games** and **anime**, or **
 <summary><b>🇧🇷 Versão em português</b></summary>
 <br/>
 
-Sou engenheiro de software com **12 anos de experiência**, levando sistemas do requisito à produção. Atuo com backend, arquitetura, automação de processos e IA generativa aplicada.
+Sou engenheiro de software com **<!--years-->12<!--/years--> anos de experiência**, levando sistemas do requisito à produção. Atuo com backend, arquitetura, automação de processos e IA generativa aplicada.
 
 Já coloquei **mais de 100 soluções em produção**.
 

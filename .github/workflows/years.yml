@@ -1,0 +1,47 @@
+name: Update years of experience
+
+on:
+  schedule:
+    - cron: "0 6 1 * *" # every 1st of the month
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+env:
+  # When your career started. Adjust if needed.
+  START_YEAR: 2014
+  START_MONTH: 1
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Compute years and update README
+        run: |
+          year=$(date -u +%Y)
+          month=$(date -u +%-m)
+          years=$((year - START_YEAR))
+          if [ "$month" -lt "$START_MONTH" ]; then years=$((years - 1)); fi
+          echo "Years of experience: $years"
+
+          # Text markers: <!--years-->N<!--/years-->
+          sed -i -E "s|<!--years-->[0-9]+<!--/years-->|<!--years-->${years}<!--/years-->|g" README.md
+          # Typing SVG: any line starting with N+years+
+          sed -i -E "s/([=;])[0-9]+\+years\+/\1${years}+years+/g" README.md
+          # Shields badge: experience-N%2B
+          sed -i -E "s/experience-[0-9]+%2B/experience-${years}%2B/g" README.md
+
+      - name: Commit if changed
+        run: |
+          if git diff --quiet; then
+            echo "No changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "chore: update years of experience"
+          git push
