@@ -28,10 +28,10 @@ Since 2018 I've been building for the **legal sector**: REST APIs, integrations,
       RPA orchestration: queue with retry and backoff, cron scheduling, live logs over SSE and signed webhooks.
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/JhonathanDomingues/leitor-de-contratos"><img src="https://raw.githubusercontent.com/JhonathanDomingues/leitor-de-contratos/main/docs/extracao.png" alt="leitor-de-contratos" /></a>
-      <br/><sub><code>python · ai</code></sub>
-      <h3><a href="https://github.com/JhonathanDomingues/leitor-de-contratos">leitor-de-contratos</a></h3>
-      Turns contract text into validated, structured data: parties, values, dates, terms and penalties.
+      <a href="https://github.com/JhonathanDomingues/rag-juridico-local"><img src="https://raw.githubusercontent.com/JhonathanDomingues/rag-juridico-local/main/docs/interface.png" alt="RAG Local web interface" /></a>
+      <br/><sub><code>python · rag</code></sub>
+      <h3><a href="https://github.com/JhonathanDomingues/rag-juridico-local">RAG Local</a></h3>
+      Chat with your documents offline: cited answers, local LLMs (Ollama, LM Studio) and prompt-injection sanitization.
     </td>
   </tr>
   <tr>
@@ -53,7 +53,7 @@ Since 2018 I've been building for the **legal sector**: REST APIs, integrations,
 **More:**
 [`hub-integracoes`](https://github.com/JhonathanDomingues/hub-integracoes) one OpenAPI contract, Python and Go implementations ·
 [`guardrail-gateway`](https://github.com/JhonathanDomingues/guardrail-gateway) LLM proxy that blocks prompt injection ·
-[`rag-juridico-local`](https://github.com/JhonathanDomingues/rag-juridico-local) local RAG over legal documents ·
+[`leitor-de-contratos`](https://github.com/JhonathanDomingues/leitor-de-contratos) contract text → structured data (parties, values, terms) ·
 [`exemplo-RPA-Selenium-API-DB`](https://github.com/JhonathanDomingues/exemplo-RPA-Selenium-API-DB) scraping robot → API → database
 
 ## `$ stack --all`
