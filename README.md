@@ -1,9 +1,9 @@
-<a href="https://jhonathandomingues.github.io">
+<a href="https://jhonathandomingues.github.io/portfolio">
   <img src="./assets/hero.svg" width="100%" alt="Jhonathan Domingues — Software Engineer · Backend, software architecture, automation and AI · São Paulo, BR" />
 </a>
 
 <p align="center">
-  <a href="https://jhonathandomingues.github.io"><img src="https://img.shields.io/badge/Portfolio-3b82f6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://jhonathandomingues.github.io/portfolio"><img src="https://img.shields.io/badge/Portfolio-3b82f6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/jhonathan-teixeira-3a2918a2/"><img src="https://img.shields.io/badge/LinkedIn-131316?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:domingues.jhonathan@gmail.com"><img src="https://img.shields.io/badge/Email-131316?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
@@ -109,6 +109,6 @@ Já são **mais de 100 soluções em produção**. Um exemplo: atividades operac
 
 Sempre gostei de tecnologia, e foi isso que me levou à programação. **Hardware** me atrai tanto quanto software. Fora do teclado, curto **esportes**, **games**, **animes**, **viajar** e o **campo**.
 
-🌐 Portfólio: **[jhonathandomingues.github.io](https://jhonathandomingues.github.io)**
+🌐 Portfólio: **[jhonathandomingues.github.io](https://jhonathandomingues.github.io/portfolio)**
 
 </details>
