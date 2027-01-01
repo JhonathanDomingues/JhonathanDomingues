@@ -10,7 +10,7 @@
 
 ## `$ cat about.md`
 
-I'm a software engineer with **<!--years-->12<!--/years--> years of experience**, taking systems from requirements to production on my own: business analysis, architecture, data modeling, infrastructure, security, implementation, testing, deployment and support.
+I'm a software engineer with **<!--years-->13<!--/years--> years of experience**, taking systems from requirements to production on my own: business analysis, architecture, data modeling, infrastructure, security, implementation, testing, deployment and support.
 
 Since 2018 I've been building for the **legal sector**: REST APIs, integrations, RPA orchestration and **generative AI** that reads contracts and documents, extracts information and automates whole workflows, with **prompt-injection defense** designed in from day one.
 
@@ -101,7 +101,7 @@ I've always loved technology, and that's what led me to programming. **Hardware*
 <summary><b>🇧🇷 Versão em português</b></summary>
 <br/>
 
-Sou engenheiro de software com **<!--years-->12<!--/years--> anos de experiência** e atuo de forma autônoma em todo o ciclo de um sistema: análise de negócio, arquitetura, modelagem de dados, infraestrutura, segurança, implementação, testes, implantação e sustentação.
+Sou engenheiro de software com **<!--years-->13<!--/years--> anos de experiência** e atuo de forma autônoma em todo o ciclo de um sistema: análise de negócio, arquitetura, modelagem de dados, infraestrutura, segurança, implementação, testes, implantação e sustentação.
 
 Desde 2018 desenvolvo para o **setor jurídico**: APIs REST, integrações, orquestração de robôs RPA e **IA generativa** que interpreta contratos e documentos, extrai informações e automatiza fluxos inteiros, com **defesa contra prompt injection** desde o início do projeto.
 

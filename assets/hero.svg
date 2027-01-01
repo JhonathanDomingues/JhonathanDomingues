@@ -41,7 +41,7 @@
   <!-- destaque azul -->
   <rect x="608" y="228" width="282" height="200" rx="22" fill="#3b82f6"/>
   <text class="sans" x="634" y="264" font-size="14" fill="#ffffff" fill-opacity=".85">experience</text>
-  <text class="sans" x="634" y="350" font-size="56" font-weight="700" fill="#ffffff" letter-spacing="-2"><!--years-->12<!--/years--><tspan font-size="28" letter-spacing="-.5" dx="8">years</tspan></text>
+  <text class="sans" x="634" y="350" font-size="56" font-weight="700" fill="#ffffff" letter-spacing="-2"><!--years-->13<!--/years--><tspan font-size="28" letter-spacing="-.5" dx="8">years</tspan></text>
   <text class="sans" x="634" y="388" font-size="14" fill="#ffffff" fill-opacity=".9">as a developer, since 2014</text>
   <text class="sans" x="634" y="408" font-size="14" fill="#ffffff" fill-opacity=".9">100+ solutions in production</text>
 
